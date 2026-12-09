@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>守拙音效 · 视频预览</title>
+  <link rel="stylesheet" href="/video/assets/fonts/fonts.css">
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #000; color: #ddd; }
+    body { font: 14px system-ui, sans-serif; }
+    main { display: grid; place-content: center; justify-items: center; gap: 12px; min-height: 100vh; }
+    #stage { position: relative; width: min(100vw, calc((100vh - 76px) * 4 / 3)); aspect-ratio: 4 / 3; }
+    #stage canvas { display: block; width: 100%; height: 100%; }
+    #stage canvas[hidden] { display: none; }
+    audio { width: min(90vw, 420px); height: 48px; }
+    [hidden] { display: none; }
+  </style>
+  <script src="/video/shared/vendor/matter.min.js"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/video/shared/vendor/three.module.min.js",
+        "postprocessing": "/video/shared/vendor/postprocessing.module.js"
+      }
+    }
+  </script>
+  <script type="module" src="/video/shared/player.js"></script>
+</head>
+<body>
+  <main>
+    <div id="stage" role="img" aria-label="守拙音效动画"></div>
+    <p id="status" role="status">正在加载视频…</p>
+    <audio controls hidden aria-label="播放、进度与音量"></audio>
+  </main>
+</body>
+</html>

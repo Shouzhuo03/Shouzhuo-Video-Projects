@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "Video Sans";
+  src: url("./video-sans-400.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Video Sans";
+  src: url("./video-sans-500.woff2") format("woff2");
+  font-weight: 500;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Video Sans";
+  src: url("./video-sans-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Video Sans";
+  src: url("./video-sans-900.woff2") format("woff2");
+  font-weight: 900;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Video Emoji";
+  src: url("./video-emoji.woff2") format("woff2");
+  unicode-range: U+1F31A, U+1F440, U+1F62D, U+1F64F, U+1F979;
+  font-display: block;
+}
