@@ -2,16 +2,19 @@
 
 [English](README.en.md)
 
-这里收录了我已发布的四个视频工程。下载并解压仓库后，前三个工程可以用 Chrome 或 Chromium 打开各自的 `index.html`，点「播放」离线预览。请保留完整的项目目录，让浏览器能加载脚本、字体和素材。
+这里收录了我已发布的五个视频工程。下载并解压仓库后，前三个工程可以用 Chrome 或 Chromium 打开各自的 `index.html`，点「播放」离线预览。请保留完整的项目目录，让浏览器能加载脚本、字体和素材。
 
-| 项目 | B 站原视频 | 预览入口 | 可改文案 |
+| 项目 | B 站原视频 | 预览入口 | 可修改内容 |
 | --- | --- | --- | --- |
 | 分身乏术 | [《分身乏术》｜这也是 Ai 做的视频！！？](https://www.bilibili.com/video/BV1rJno6EECw/) | [index.html](01-split-desktop/index.html) | [config.js](01-split-desktop/config.js) 的通知、图标名称、桌面菜单、时钟和片尾标题 |
 | 复刻 | [【接受挑战】我用 Ai复刻了这个爆火视频](https://www.bilibili.com/video/BV1rwWd6QEUk/) | [index.html](02-recreation-film/index.html) | [config.js](02-recreation-film/config.js) 的帖子、对白、画布标签、两段视频占位文案、片尾标题和致谢 |
 | 没有 AI 的世界线 | [古法手搓老艺术家想要回到没有Ai的世界线](https://www.bilibili.com/video/BV1eG4K6kERC/) | [index.html](03-world-without-ai/index.html) | [config.js](03-world-without-ai/config.js) 的片尾标题、沿曲线出现的文字和画面内的日志 |
 | [音效视频](04-sfx-video/) | [我把我对音效的全部理解浓缩成...](https://www.bilibili.com/video/BV1GVC3zLEoX/) | [预览指南](04-sfx-video/README.md) | [分段源码与参数](04-sfx-video/video/segments/) |
+| [鼠标动效](05-cursor-video/) | [我对鼠标动效的全部理解浓缩成。。。](https://www.bilibili.com/video/BV1DNUfz9Ex3/) | [预览指南](05-cursor-video/README.md) | [params.json](05-cursor-video/video/segments/seg01/params.json) 中的问候语、开场光标大小和片尾停留帧数 |
 
-音效视频可以单独下载。解压后在工程目录用 Node.js 22 或更新版本运行 `npm start`，然后用 Chrome 或 Edge 打开终端显示的地址。 [下载音效视频源码 ZIP](https://github.com/Shouzhuo03/Shouzhuo-Video-Projects/releases/download/sfx-video-v1.0.0/shouzhuo-sfx-video-source.zip)
+第 4、5 个工程可以单独下载。解压后在对应的工程目录用 Node.js 22 或更新版本运行 `npm start`，然后用 Chrome 或 Edge 打开终端显示的地址。鼠标动效为无声动画，按空格播放或暂停，按左右方向键逐帧查看。
+
+[下载音效视频源码 ZIP](https://github.com/Shouzhuo03/Shouzhuo-Video-Projects/releases/download/sfx-video-v1.0.0/shouzhuo-sfx-video-source.zip) · [下载鼠标动效源码 ZIP](https://github.com/Shouzhuo03/Shouzhuo-Video-Projects/releases/download/cursor-video-v1.0.0/shouzhuo-cursor-video-source.zip)
 
 保存配置并刷新预览即可看到修改。《没有 AI 的世界线》的日志条目里，第二项是画面文字，第三项若存在是镜头定位用的标识。随附字体覆盖常用简体汉字，其余字会使用系统已安装的中文字体。
 

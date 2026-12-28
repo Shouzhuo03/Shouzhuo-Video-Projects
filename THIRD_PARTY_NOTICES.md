@@ -16,7 +16,7 @@
 - **Noto Sans SC**，Adobe 的版权声明随字体授权文本保留。[Google Fonts 上游](https://github.com/google/fonts/tree/main/ofl/notosanssc)
 - **JetBrains Mono**，JetBrains。[项目](https://github.com/JetBrains/JetBrainsMono)
 
-字体为 SIL Open Font License 1.1。各项目的 `fonts.css` 保留相应的版权声明和完整许可文本。随项目分发的是 WOFF2 字体子集。
+各项目随附的 WOFF2 字体子集采用 SIL Open Font License 1.1，并附有相应的版权声明和完整许可文本。
 
 ## 绘制技法与故事来源
 
@@ -28,3 +28,9 @@
 - [Three.js 许可](04-sfx-video/video/shared/vendor/three-LICENSE.txt)
 - [Matter.js 许可](04-sfx-video/video/shared/vendor/matter-LICENSE.txt)
 - [postprocessing 许可](04-sfx-video/video/shared/vendor/postprocessing-LICENSE.txt)
+
+## 鼠标动效
+
+- [鼠标动效组件](05-cursor-video/video/shared/cursor/)采用 [MIT 许可](05-cursor-video/video/shared/cursor/LICENSE.txt)。
+- Video Sans 字体子集和开场字形轮廓来自 Adobe 思源黑体简体中文版 2.005，采用 [SIL OFL 1.1](05-cursor-video/video/assets/fonts/OFL.txt)。
+- 片尾 GitHub 标志来自 [Octicons](https://github.com/primer/octicons)，采用 [MIT 许可](05-cursor-video/video/shared/descent/Octicons-LICENSE.txt)。
